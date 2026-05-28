@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-label="large dog wash">
+  <rect width="760" height="900" fill="#e9c99c"/>
+  <rect x="82" y="132" width="596" height="620" rx="62" fill="#fffaf1"/>
+  <ellipse cx="380" cy="455" rx="220" ry="245" fill="#c9914f"/>
+  <ellipse cx="380" cy="502" rx="152" ry="132" fill="#f7d6a8"/>
+  <path d="M205 340 C130 440 182 602 270 565 C318 545 292 392 205 340 Z" fill="#8f6134"/>
+  <path d="M555 340 C630 440 578 602 490 565 C442 545 468 392 555 340 Z" fill="#8f6134"/>
+  <circle cx="320" cy="445" r="20" fill="#22201d"/>
+  <circle cx="440" cy="445" r="20" fill="#22201d"/>
+  <path d="M360 510 Q380 532 400 510" stroke="#22201d" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M305 596 Q380 650 455 596" stroke="#e96f53" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <g fill="#ffffff" opacity="0.86">
+    <circle cx="190" cy="205" r="30"/>
+    <circle cx="242" cy="250" r="18"/>
+    <circle cx="600" cy="240" r="24"/>
+    <circle cx="558" cy="180" r="15"/>
+    <circle cx="620" cy="322" r="13"/>
+  </g>
+</svg>

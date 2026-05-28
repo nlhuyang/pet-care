@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-label="clean cat portrait">
+  <rect width="760" height="900" fill="#243a37"/>
+  <circle cx="170" cy="160" r="135" fill="#e96f53" opacity="0.56"/>
+  <rect x="102" y="155" width="556" height="604" rx="56" fill="#fffaf1"/>
+  <path d="M242 382 L198 214 L350 315 Z" fill="#5c5f65"/>
+  <path d="M518 382 L562 214 L410 315 Z" fill="#5c5f65"/>
+  <ellipse cx="380" cy="455" rx="208" ry="178" fill="#777d86"/>
+  <ellipse cx="380" cy="515" rx="144" ry="94" fill="#ffffff"/>
+  <circle cx="318" cy="435" r="18" fill="#f2b84b"/>
+  <circle cx="442" cy="435" r="18" fill="#f2b84b"/>
+  <path d="M366 496 Q380 512 394 496" stroke="#22201d" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M282 520 H192 M286 548 H200 M478 520 H568 M474 548 H560" stroke="#6d675f" stroke-width="7" stroke-linecap="round"/>
+  <rect x="286" y="650" width="188" height="42" rx="21" fill="#2d7d72"/>
+</svg>

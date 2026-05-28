@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="freshly groomed dog">
+  <rect width="900" height="1100" fill="#dff1ed"/>
+  <path d="M0 845 C160 760 260 900 440 808 C620 714 720 785 900 700 L900 1100 L0 1100 Z" fill="#fffaf1"/>
+  <rect x="150" y="185" width="600" height="720" rx="70" fill="#ffffff"/>
+  <circle cx="450" cy="500" r="230" fill="#f0c98e"/>
+  <circle cx="285" cy="445" r="95" fill="#7a5940"/>
+  <circle cx="615" cy="445" r="95" fill="#7a5940"/>
+  <ellipse cx="450" cy="535" rx="178" ry="155" fill="#fff7e4"/>
+  <circle cx="390" cy="505" r="20" fill="#22201d"/>
+  <circle cx="510" cy="505" r="20" fill="#22201d"/>
+  <path d="M430 565 Q450 585 470 565" stroke="#22201d" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M350 650 Q450 720 550 650" stroke="#e96f53" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M268 760 C312 710 588 710 632 760 L632 850 L268 850 Z" fill="#2d7d72"/>
+  <circle cx="300" cy="252" r="24" fill="#ffffff" opacity="0.9"/>
+  <circle cx="650" cy="278" r="18" fill="#ffffff" opacity="0.9"/>
+  <circle cx="710" cy="340" r="14" fill="#ffffff" opacity="0.9"/>
+</svg>

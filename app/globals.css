@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #22201d;
+  --muted: #6d675f;
+  --paper: #fffaf1;
+  --soft: #f6efe3;
+  --line: #e7dcca;
+  --brand: #2d7d72;
+  --brand-dark: #1f5d56;
+  --coral: #e96f53;
+  --sun: #f2b84b;
+  --white: #ffffff;
+  --shadow: 0 18px 50px rgba(44, 37, 27, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.hero-bg {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(24, 41, 37, 0.78),
+      rgba(24, 41, 37, 0.32) 58%,
+      rgba(24, 41, 37, 0.18)
+    ),
+    url("https://images.pexels.com/photos/19145897/pexels-photo-19145897.jpeg?cs=srgb&dl=pexels-goochie-poochie-19145897.jpg&fm=jpg")
+      center / cover;
+}
+
+.store-map::before,
+.store-map::after {
+  content: "";
+  position: absolute;
+  inset: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.store-map::before {
+  width: 145%;
+  height: 58px;
+  left: -18%;
+  top: 44%;
+  background: #ffffff;
+  border: 1px solid rgba(225, 214, 196, 0.9);
+  transform: rotate(-16deg);
+  box-shadow:
+    0 92px 0 #ffffff,
+    0 93px 0 rgba(225, 214, 196, 0.9);
+}
+
+.store-map::after {
+  width: 52px;
+  height: 145%;
+  left: 56%;
+  top: -22%;
+  background: #ffffff;
+  border: 1px solid rgba(225, 214, 196, 0.9);
+  transform: rotate(24deg);
+  box-shadow:
+    -142px 0 0 #ffffff,
+    -143px 0 0 rgba(225, 214, 196, 0.9);
+}
